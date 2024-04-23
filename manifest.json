@@ -3,15 +3,12 @@
   "version": "3.0",
   "manifest_version": 3,
   "description": "Check cryptocurrencies' prices, changes on your browser immediately..",
-  "permissions": [
-    "activeTab"
-  ],
   "background": {
     "service_worker": "js/script.js"
   },
   "action": {
     "default_popup": "popup.html",
-    "default_popup_tab_title": "Coin Master"
+    "default_popup_tab_title": "CoinMarketCap Tracker"
   },
   "icons": {
     "16": "img/Bitcoin-icon.png",
